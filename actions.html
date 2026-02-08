@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Netaji Actions</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .container {
+      display: flex;
+      height: 100vh;
+    }
+
+    .sidebar {
+      width: 20%;
+      background-color: #ffe6e6;
+      padding: 1em;
+      border-right: 2px solid #ccc;
+    }
+
+    .sidebar button {
+      display: block;
+      width: 100%;
+      margin: 0.5em 0;
+      padding: 10px;
+      font-weight: bold;
+      background-color: #d9534f;
+      border: none;
+      color: white;
+      cursor: pointer;
+      border-radius: 4px;
+    }
+
+    .sidebar button:hover {
+      background-color: #c9302c;
+    }
+
+    .content {
+      flex: 1;
+      padding: 2em;
+      overflow-y: auto;
+      background: linear-gradient(to right, #ffb765, #ffffff, #41ff30);
+    }
+
+    .content img {
+      width: 27%;
+      height: 252px;
+      margin: 1em 0;
+      border: 2px solid #333;
+      border-radius: 45%;
+      opacity: 0;
+      transform: scale(1.2);
+      transition: opacity 0.5s , transform 0.5s;
+      animation: fade 4s forwards;
+      
+    }
+
+    
+@keyframes fade{
+  0%{
+    opacity:0;
+    transform: scale(0.2);
+  }
+  100%{
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+.content img:hover{
+    transition: all 1s ease-in-out;
+    border-radius: 10px;
+}
+
+    .hidden {
+      display: none;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="sidebar">
+      <button onclick="showAction('escape')">Escape from India</button><BR><BR>
+      <button onclick="showAction('join_axis')">Join Axis Powers</button><BR><BR>
+      <button onclick="showAction('ina_form')">Form INA</button><BR><BR>
+      <button onclick="showAction('call_india')">Call to Indians</button><BR><BR><BR><BR>
+      <a href="index.html"><button>HOME</button></a>
+    </div>
+
+    <div class="content">
+      <div id="escape" class="action-section">
+        <center><h2>Escape from British Surveillance</h2>
+        <img src="download (9).jpg" alt="Escape"></center>
+        <p>In 1941, Netaji secretly escaped British house arrest in Calcutta and traveled incognito through Afghanistan and Russia to reach Germany. This daring move shocked the British intelligence.</p>
+        <br><br><br>
+        <h2><u>Background</u></h2>
+
+        <ul>
+        <li>Netaji Subhash Chandra Bose was under British surveillance due to his involvement in the Indian independence movement.</li>
+        <li>The British government considered him a threat to their rule in India and closely monitored his activities.</li>
+        </ul><br>
+        
+        <h2><u>The Escape</u></h2>
+        
+        <ul>
+        <li>In 1941, Bose escaped from house arrest in Calcutta and made his way to Germany, where he sought support for India's independence.</li>
+        <li>Bose used various disguises and aliases to evade British agents and successfully reached Germany.</li>
+        </ul><br>
+        
+        <h2><u>Significance</u></h2>
+        
+        <ul>
+        <li>Bose's escape was a significant event in his life, allowing him to continue his fight for India's independence.</li>
+        <li>The escape demonstrated Bose's determination and resourcefulness in the face of adversity.</li>
+        </ul><br>
+        
+        <h2><u>Legacy</u></h2>
+        
+        <ul>
+        <li>Bose's escape has become a legendary part of Indian history, symbolizing his courage and commitment to the cause of Indian independence.</li>
+        <li>The event continues to inspire Indians and others around the world who value freedom and self-determination.</li>
+        </ul>
+      </div>
+
+      
+      
+      <div id="join_axis" class="action-section hidden">
+        <center><h2>Alliance with Axis Powers</h2>
+        <img src="images (1).jpg" alt="Netaji Axis"></center>
+        <p>Bose allied with Germany and Japan during WWII to gain military support for India’s liberation, a bold and controversial move in the global political scene.</p>
+        <br><br><br>
+        <h2><u>Background</u></h2>
+
+<ul>
+<li>Netaji Subhash Chandra Bose sought support from Axis powers (Germany, Italy, and Japan) to aid India's independence movement.</li>
+<li>Bose believed that an alliance with Axis powers could help weaken British rule in India.</li>
+</ul><br>
+
+<h2><u>Alliances</u></h2>
+
+<ul>
+<li><strong>Germany</strong>: Bose formed an alliance with Nazi Germany, receiving support and resources for the Indian independence movement.</li>
+<li><strong>Japan</strong>: Bose formed an alliance with Japan, which provided significant military and financial support for the Indian National Army (INA).</li>
+</ul><br>
+
+<h2><u>Controversy</u></h2>
+
+<ul>
+<li>Bose's alliances with Axis powers have been subject to controversy and debate, with some criticizing his decision to ally with regimes known for their authoritarian and racist policies.</li>
+<li>Others argue that Bose's actions were pragmatic and necessary to achieve India's independence.</li>
+</ul><br>
+
+<h2><u>Legacy</u></h2>
+
+<ul>
+<li>Bose's alliances with Axis powers remain a complex and contested aspect of his legacy.</li>
+<li>The alliances played a significant role in shaping the course of India's independence movement and continue to be studied and debated by historians and scholars.</li>
+</ul>
+      </div>
+
+
+
+<div id="ina_form" class="action-section hidden">
+  <center><h2>Formation of INA</h2>
+  <img src="download (4).jpg" alt="INA Forming"></center>
+  <p>He took over the Indian National Army and transformed it into a powerful symbol of resistance. The INA fought alongside Japanese forces in battles against the British in Burma and India.</p>
+  <br><br><br>
+   <h2><u>Background</u></h2>
+
+<ul>
+<li>Netaji Subhash Chandra Bose formed the INA in 1942 in Southeast Asia.</li>
+<li>The INA was composed of Indian soldiers who were prisoners of war or had defected from the British Indian Army.</li>
+</ul><br>
+
+<h2><u>Purpose</u></h2>
+
+<ul>
+<li>The INA's primary objective was to fight for India's independence from British rule.</li>
+<li>Bose sought to use the INA to launch a military campaign against British forces in India.</li>
+</ul><br>
+
+<h2><u>Key Features</u></h2>
+
+<ul>
+<li><strong>Leadership</strong>: Netaji Subhash Chandra Bose was the supreme commander of the INA.</li>
+<li><strong>Military Campaigns</strong>: The INA fought alongside the Japanese army in Burma and India.</li>
+<li><strong>Nationalist Spirit</strong>: The INA was driven by a strong nationalist spirit, with its soldiers fighting for India's freedom.</li>
+</ul><br>
+
+<h2><u>Legacy</u></h2>
+
+<ul>
+<li>The INA played a significant role in India's independence movement.</li>
+<li>The INA's efforts, although ultimately unsuccessful in achieving immediate independence, contributed to the broader movement for Indian independence.</li>
+</ul>
+      </div>
+
+      
+      
+      <div id="call_india" class="action-section hidden">
+        <center><h2>"Delhi Chalo" Call</h2>
+        <img src="download (11).jpg" alt="Delhi Chalo"></center>
+        <p>He inspired millions by urging the INA and Indians to march to Delhi, symbolizing the final push to oust the British. His speeches fueled nationwide passion for freedom.</p>
+        <br><br><br>
+        <h2><u>Background</u></h2>
+
+        <ul>
+        <li>Netaji Subhash Chandra Bose gave the iconic "Delhi Chalo" call to the Indian National Army (INA) and Indians.</li>
+        <li>The call was a rallying cry for the INA's military campaign against British forces in India.</li>
+        </ul><br>
+        
+        <h2><u>Meaning</u></h2>
+        
+        <ul>
+        <li>"Delhi Chalo" translates to "March to Delhi," symbolizing the INA's objective to liberate India from British rule.</li>
+        <li>The call represented a bold and determined effort to challenge British authority.</li>
+        </ul><br>
+        
+        <h2><u>Impact</u></h2>
+        
+        <ul>
+        <li>The "Delhi Chalo" call inspired INA soldiers and Indians to fight for independence.</li>
+        <li>The call became a powerful symbol of resistance against British rule.</li>
+        </ul><br>
+        
+        <h2><u>Legacy</u></h2>
+        
+        <ul>
+        <li>The "Delhi Chalo" call remains an iconic moment in Indian history.</li>
+        <li>It continues to inspire Indians and symbolize the determination and courage of those who fought for India's freedom.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    function showAction(id) {
+      const sections = document.querySelectorAll('.action-section');
+      sections.forEach(sec => sec.classList.add('hidden'));
+      document.getElementById(id).classList.remove('hidden');
+    }
+
+    // Default view
+    showAction('escape');
+  </script>
+</body>
+</html>

@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Netaji Myths</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .container {
+      display: flex;
+      height: 100vh;
+    }
+
+    .sidebar {
+      width: 20%;
+      background-color: #f3e6ff;
+      padding: 1em;
+      border-right: 2px solid #ccc;
+    }
+
+    .sidebar button {
+      display: block;
+      width: 100%;
+      margin: 0.5em 0;
+      padding: 10px;
+      font-weight: bold;
+      background-color: #6f42c1;
+      border: none;
+      color: white;
+      cursor: pointer;
+      border-radius: 4px;
+    }
+
+    .sidebar button:hover {
+      background-color: #5936a3;
+    }
+
+    .content {
+      flex: 1;
+      padding: 2em;
+      overflow-y: auto;
+      background: linear-gradient(to right, #ffb765, #ffffff, #41ff30);
+    }
+
+    .content img {
+      width: 27%;
+      height: 252px;
+      margin: 1em 0;
+      border: 2px solid #333;
+      border-radius: 45%;
+      opacity: 0;
+      transform: scale(1.2);
+      transition: opacity 0.5s , transform 0.5s;
+      animation: fade 4s forwards;
+      
+    }
+
+    
+@keyframes fade{
+  0%{
+    opacity:0;
+    transform: scale(0.2);
+  }
+  100%{
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.content img:hover{
+    transition: all 1s ease-in-out;
+    border-radius: 10px;
+}
+
+    .hidden {
+      display: none;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="sidebar">
+      <button onclick="showMyth('crash')">Plane Crash Theory</button><BR><BR>
+      <button onclick="showMyth('gumnami')">Gumnami Baba Theory</button><BR><BR>
+      <button onclick="showMyth('russia')">Russian Custody Theory</button><BR><BR>
+      <button onclick="showMyth('immortal')">Immortal Patriot Myth</button><BR><BR><BR><BR>
+      <a href="index.html"><button>HOME</button></a>
+    </div>
+
+    <div class="content">
+      <div id="crash" class="myth-section">
+        <center><h2>Plane Crash Theory – 1945</h2>
+        <img src="images (6).jpg" alt="Crash Theory"></center>
+        <p>The official version claims Netaji died in a plane crash in Taiwan on August 18, 1945. However, the absence of his body led to widespread skepticism and investigations.</p>
+        <h2>Netaji Subhash Chandra Bose - The Mystery of His Disappearance</h2>
+        <h3>The Official Story</h3>
+          <p>
+            According to the official version released by the British and Japanese authorities, <strong>Netaji Subhash Chandra Bose</strong> died in a <strong>plane crash on 18 August 1945</strong> in <strong>Taipei, Taiwan</strong>, while en route to Japan. It was reported that the overloaded Japanese bomber he boarded caught fire during take-off, resulting in fatal burns.
+          </p>
+        
+          <h3>The Myth</h3>
+          <p>
+            Despite this account, many Indians refused to believe that Netaji died in that crash. For decades, the <strong>"Plane Crash Theory"</strong> has been surrounded by suspicion, alternative theories, and lack of conclusive proof.
+          </p>
+        
+          <h3>Why It Is Disputed</h3>
+          <ul>
+            <li>No photograph or body of Bose was ever publicly shown or confirmed.</li>
+            <li>Some reports claim he was seen alive years after 1945.</li>
+            <li>Japanese medical records and witness accounts were inconsistent.</li>
+            <li>Indian government inquiries (Shah Nawaz, Khosla, Mukherjee Commissions) could not conclusively verify the crash theory.</li>
+          </ul>
+        
+          <h3>Alternative Beliefs</h3>
+          <p>
+            Many believe Netaji survived the crash and went into hiding for political reasons. The most popular alternate theory is that he lived in disguise as the reclusive holy man <strong>"Gumnami Baba"</strong> in Uttar Pradesh.
+          </p>
+        
+          <h3>Impact</h3>
+          <p>
+            The plane crash theory remains one of India's greatest historical mysteries. It continues to inspire research, books, films, and debates across the country.
+          </p>
+        
+          <hr>
+        
+          <p><em>"The mystery of Netaji's disappearance is not just about one man — it is about the soul of India seeking truth."</em></p>
+      </div>
+
+
+
+      <div id="gumnami" class="myth-section hidden">
+       <center> <h2>Gumnami Baba – Living in Disguise?</h2>
+        <img src="gumnam baba.jpg" alt="Gumnami Baba"></center>
+        <p>Some believe Netaji lived anonymously as 'Gumnami Baba' in Uttar Pradesh until the 1980s. DNA tests and government inquiries have not fully resolved this theory.</p>
+        <h2>Did Netaji Subhash Chandra Bose Live in Disguise?</h2>
+
+        <h3>Who was Gumnami Baba?</h3>
+        <p>
+          <strong>Gumnami Baba</strong> was a mysterious and reclusive monk who lived in Faizabad, Uttar Pradesh, until his death in 1985. He stayed mostly hidden, never revealed his face to the public, and lived under strict secrecy. Locals and visitors claimed he spoke fluent English, Bengali, and German, and had deep knowledge of Netaji’s life.
+        </p>
+      
+        <h3>The Theory</h3>
+        <p>
+          According to this theory, Netaji Subhash Chandra Bose did not die in the 1945 plane crash. Instead, he returned to India in secret and lived as Gumnami Baba to protect sensitive political information or due to agreements with foreign powers.
+        </p>
+      
+        <h3>Supporting Claims</h3>
+        <ul>
+          <li>Handwriting experts found strong similarities between Netaji’s and Gumnami Baba’s handwriting.</li>
+          <li>Books, letters, typewriters, and personal belongings linked to Netaji were found in the monk’s room.</li>
+          <li>Witnesses reported that Gumnami Baba often referred to key historical events and world leaders with insider knowledge.</li>
+        </ul>
+      
+        <h3>Investigations</h3>
+        <p>
+          The <strong>Justice Mukherjee Commission of Inquiry (1999–2005)</strong> investigated this theory. While it rejected the plane crash theory, it did not confirm Gumnami Baba was Netaji due to lack of definitive DNA evidence.
+        </p>
+      
+        <h3>Public Debate</h3>
+        <p>
+          Many believe the truth was hidden for political reasons. Writers, researchers, and family members remain divided. Films and documentaries have also explored the Gumnami Baba mystery.
+        </p>
+      
+        <h3>Legacy</h3>
+        <p>
+          Whether or not Gumnami Baba was Netaji, the theory reflects the deep admiration and emotional connection Indians have with Subhash Chandra Bose. The mystery continues to fuel public curiosity and demand for declassified files.
+        </p>
+      
+        <hr>
+      
+        <p><em>"The truth is rarely pure and never simple."</em><br>– Oscar Wilde</p>
+      </div>
+
+
+
+      <div id="russia" class="myth-section hidden">
+       <center> <h2>Russian Custody Theory</h2>
+        <img src="images (3).jpg" alt="Russia Theory"></center>
+        <p>Another theory suggests Netaji was taken into Soviet custody after the war and possibly died in a Russian gulag. No conclusive evidence has been found to prove this.</p>
+        <h2>Was Netaji Subhash Chandra Bose Captured by the Soviet Union?</h2>
+
+        <h3>Overview</h3>
+        <p>
+          The <strong>Russian Custody Theory</strong> suggests that Netaji Subhash Chandra Bose did not die in a plane crash in 1945. Instead, he allegedly traveled to the Soviet Union, where he was taken into custody — possibly with the knowledge of British or Indian authorities.
+        </p>
+      
+        <h3>Background</h3>
+        <p>
+          After the collapse of the Axis powers in World War II, Netaji was believed to be looking for support from the Soviet Union to continue his struggle for India’s independence. According to this theory, he flew from Saigon (now Ho Chi Minh City) intending to enter the USSR.
+        </p>
+      
+        <h3>Key Claims</h3>
+        <ul>
+          <li>Intelligence sources and defectors claimed Bose was in Soviet territory after 1945.</li>
+          <li>Several unofficial testimonies indicated he was imprisoned or kept under surveillance in Siberia or other remote regions.</li>
+          <li>Files from India, Russia, and the UK remain classified or redacted, adding to the mystery.</li>
+        </ul>
+      
+        <h3>Investigations</h3>
+        <p>
+          The <strong>Mukherjee Commission (1999–2005)</strong> investigated the theory and sought information from Russian archives. While it found no confirmed proof, the Commission concluded that the plane crash theory lacked sufficient evidence, leaving the Russian theory plausible but unproven.
+        </p>
+      
+        <h3>Challenges</h3>
+        <ul>
+          <li>No definitive documentary evidence from Soviet records has confirmed Netaji's presence.</li>
+          <li>Many relevant Russian files are still not publicly accessible or were possibly destroyed.</li>
+          <li>Indian government responses have often been vague or classified.</li>
+        </ul>
+      
+        <h3>Public Sentiment</h3>
+        <p>
+          Many Indians believe Netaji’s fate was deliberately hidden for geopolitical reasons. The Russian Custody Theory remains a symbol of that uncertainty and the demand for truth.
+        </p>
+      
+        <hr>
+      
+        <p><em>"Truth is like a torch; the more it is shaken, the more it shines."</em></p>
+      </div>
+
+
+
+      <div id="immortal" class="myth-section hidden">
+        <center><h2>The Immortal Patriot</h2>
+        <img src="dd.jpg" alt="Immortal Myth"></center>
+        <p>Many believe Netaji did not die at all but continues to live on through his ideas and spirit. His unresolved fate has only strengthened his legendary status.</p>
+        <h3>What Is the "Immortal Patriot" Myth?</h3>
+        <p>
+          The <strong>"Immortal Patriot"</strong> myth is not based on physical survival, but on the enduring legacy of Netaji Subhash Chandra Bose. For many Indians, he remains alive — not biologically, but spiritually and symbolically. His ideals, courage, and sacrifices are eternal.
+        </p>
+      
+        <h3>Why the Myth Exists</h3>
+        <ul>
+          <li>No confirmed death or grave has ever been proven.</li>
+          <li>Multiple theories (plane crash, Russian custody, Gumnami Baba) created an air of mystery.</li>
+          <li>People found it difficult to accept that such a powerful and fearless leader could vanish without justice.</li>
+          <li>His story inspires timeless patriotism, courage, and pride in Indian identity.</li>
+        </ul>
+      
+        <h3>In Popular Culture</h3>
+        <p>
+          Films, songs, posters, and murals often portray Netaji as a heroic figure watching over India. In many households and institutions, his portrait stands beside the national flag — a symbol of India’s fearless struggle for freedom.
+        </p>
+      
+        <h3>Legacy in the Hearts of Indians</h3>
+        <p>
+          For millions, Netaji is more than a historical figure — he is an idea. The myth of his immortality reflects people’s refusal to forget his sacrifice and their hope that his dream of a strong and united India will always live on.
+        </p>
+      
+        <h3>Quotes That Strengthen the Myth</h3>
+        <blockquote>
+          <p>“One individual may die for an idea, but that idea will, after his death, incarnate itself in a thousand lives.”<br>
+          – Netaji Subhash Chandra Bose</p>
+        </blockquote>
+      
+        <h3>Conclusion</h3>
+        <p>
+          Whether Netaji lived after 1945 or not, the belief that he is immortal captures the depth of admiration and emotional connection people feel. In this way, Netaji Bose truly became <strong>Amar Shahid</strong> — the immortal martyr.
+        </p>
+      
+        <hr>
+      
+        <p><em>"Netaji lives in every Indian who dares to dream of freedom and fights for justice."</em></p>
+      </div>
+
+
+    </div>
+  </div>
+
+  <script>
+    function showMyth(id) {
+      const sections = document.querySelectorAll('.myth-section');
+      sections.forEach(sec => sec.classList.add('hidden'));
+      document.getElementById(id).classList.remove('hidden');
+    }
+
+    showMyth('crash');
+  </script>
+</body>
+</html>

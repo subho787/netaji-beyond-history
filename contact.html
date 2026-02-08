@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>contact us</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    BODY{
+      background: url('L1.jpeg') center/cover no-repeat;
+    }
+    
+    .login-container {
+    height: 100vh;
+    
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: url('L1.jpeg') center/cover no-repeat;
+    
+  }
+  
+  .login-form { 
+    padding: 40px;
+    width: 30%;
+    background: rgba(255, 255, 255, 0.1);
+     backdrop-filter: blur(10px);
+     -webkit-backdrop-filter: blur(10px);
+    border-radius: 20px;
+    border: 3px solid transparent;
+    position: relative;
+    animation: borderLight 4s linear infinite;
+  }
+  
+
+  .login-form input,
+  .login-form select {
+    display: block;
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    background: #222;
+    color: rgb(0, 255, 255);
+    border: none;
+    border-radius: 8px;
+  }
+  
+  .login-form h2 {
+    margin-bottom: 15px;
+    color: #ff0;
+    font-size: 30px;
+    
+  }
+  
+
+  @keyframes borderLight {
+    0% {
+      box-shadow: 0 0 90px #0ff;
+    }
+    50% {
+      box-shadow: 0 0 90px #f0f;
+    }
+    100% {
+      box-shadow: 0 0 90px rgb(229, 255, 0);
+    }
+    0% {
+      box-shadow: 0 0 90px rgb(9, 255, 0);
+    }
+    50% {
+      box-shadow: 0 0 90px rgb(86, 123, 241);
+    }
+    100% {
+      box-shadow: 0 0 90px rgb(229, 255, 0);
+    }
+    0% {
+      box-shadow: 0 0 90px rgb(0, 47, 255);
+    }
+    50% {
+      box-shadow: 0 0 90px rgb(0, 255, 55);
+    }
+    100% {
+      box-shadow: 0 0 90px rgb(183, 0, 255);
+    }
+  }
+
+  .back-button-container {
+      margin-top: 10px;
+    }
+    .back-button-container button {
+      background: #222;
+      color: #ff3636;
+      margin-top:0%;
+      margin-left:90%;
+      
+      padding: 10px;
+      font-size: 26px;
+      border: none;
+      border-radius: 50%;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+      cursor: pointer;
+      transition: background 0.3s ease;
+    }
+
+   
+    .sub button {
+      background: #222;
+      color: #51ff00;
+      
+      padding: 10px;
+      font-size: 16px;
+      border: none;
+      border-radius: 17px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+      cursor: pointer;
+      transition: background 0.3s ease;
+    }
+    .sub button:HOVER {
+      color: #00ffff;
+    }
+
+
+</style></head>
+<body>
+<div class="blur">
+    <section id="login-page" class="hidden"><div class="back-button-container"><a href="index.html">
+            <button onclick="index.html()">X</button></a>
+          </div>
+      <div class="login-container">
+        
+        <form class="login-form" action="index.html">
+          
+          <center>
+          <h2>contact us</h2></center>
+          <input type="text" placeholder=" Enter your First Name" required  pattern="[a-zA-Z]{3,}" title="(use only characters )" />
+          <input type="text" placeholder=" Enter your Second Name" required  pattern="[a-zA-Z]{3,}" title= "(use only characters )" />
+          <input type="text" placeholder=" Enter your Last Name" required  pattern="[a-zA-Z]{3,}" title="(use only characters )" />
+          
+          
+          <input type="email" placeholder="Email" required />
+          <input type="tel" placeholder="Phone Number" pattern="[0-9]{10}" required title="enter your number correctly" />
+          
+           
+           
+          <input type="text" placeholder=" Enter your Query" required  pattern="[a-zA-Z0-9]{10,500}" title="Enter a valid name (use only characters )" />
+          <CENTER>
+          <input type="checkbox" required/>
+          <p class="examples">ALL DONE </p>
+          <div class="sub">
+          <button type="submit" class="hover-glow">Submit</button></div></CENTER>
+
+          
+
+          <MARQUEE><h1><FONT COLOR="orange" FAMILY="ALGERIAN">OUR TEAM WILL</FONT>&nbsp;<FONT COLOR="white" FAMILY="ALGERIAN"> BE CONT</FONT><FONT COLOR="blue" FAMILY="ALGERIAN">ACT Y</FONT><FONT COLOR="white" FAMILY="ALGERIAN">OU AS</FONT>&nbsp;<FONT COLOR="green" FAMILY="ALGERIAN">SOON AS POSSIBLE</FONT> </h1></CENTER></MARQUEE>
+  
+          
+        </form>
+      </div>
+    </section>
+  </div>
+
+
+</body>
+</html>

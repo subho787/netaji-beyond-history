@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Netaji Highlights</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .container {
+      display: flex;
+      height: 100vh;
+    }
+
+    .sidebar {
+      width: 20%;
+      background-color: #e6ffe6;
+      padding: 1em;
+      border-right: 2px solid #ccc;
+    }
+
+    .sidebar button {
+      display: block;
+      width: 100%;
+      margin: 0.5em 0;
+      padding: 10px;
+      font-weight: bold;
+      background-color: #28a745;
+      border: none;
+      color: white;
+      cursor: pointer;
+      border-radius: 4px;
+    }
+
+    .sidebar button:hover {
+      background-color: #1e7e34;
+    }
+
+    .content {
+      flex: 1;
+      padding: 2em;
+      overflow-y: auto;
+      background: linear-gradient(to right, #ffb765, #ffffff, #41ff30);
+    }
+
+    .content img {
+      width: 27%;
+      height: 252px;
+      margin: 1em 0;
+      border: 2px solid #333;
+      border-radius: 45%;
+      opacity: 0;
+      transform: scale(1.2);
+      transition: opacity 0.5s , transform 0.5s;
+      animation: fade 4s forwards;
+      
+    }
+
+    
+@keyframes fade{
+  0%{
+    opacity:0;
+    transform: scale(0.2);
+  }
+  100%{
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.content img:hover{
+    transition: all 1s ease-in-out;
+    border-radius: 10px;
+}
+
+    .hidden {
+      display: none;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="sidebar">
+      <button onclick="showHighlight('flag')">INA Flag Host</button><BR><BR>
+      <button onclick="showHighlight('slogan')">Famous Slogans</button><BR><BR>
+      <button onclick="showHighlight('women')">Rani Jhansi Regiment</button><BR><BR>
+      <button onclick="showHighlight('legacy')">National Legacy</button><BR><BR><BR><BR>
+      <a href="index.html"><button>HOME</button></a>
+    </div>
+
+    <div class="content">
+      <div id="flag" class="highlight-section">
+       <center><h2>Hoisting the Indian Flag</h2>
+        <img src="download (13).jpg" alt="INA Flag"></center> 
+        <p>In 1944, Bose hoisted the Indian tricolor on Indian soil (Andaman & Nicobar Islands), declaring it a liberated territory. A historic moment in India's freedom movement.</p>
+        <h2>Netaji Subhash Chandra Bose and the Tricolor in Indian Soil</h2>
+
+        <h3>Historic Moment</h3>
+        <p>
+          On <strong>30th December 1943</strong>, Netaji Subhash Chandra Bose, Supreme Commander of the Indian National Army (INA), hoisted the <strong>Indian national flag</strong> for the first time on liberated Indian soil at <strong>Port Blair, Andaman & Nicobar Islands</strong>. This act was a declaration of independence from British rule.
+        </p>
+      
+        <h3>Symbol of Sovereignty</h3>
+        <p>
+          The flag hoisting was not just ceremonial — it was a powerful political statement. It showed the world that parts of India were freed by the INA and the Azad Hind Government had declared India’s independence, even before 1947.
+        </p>
+      
+        <h3>Event Details</h3>
+        <ul>
+          <li><strong>Date:</strong> 30 December 1943</li>
+          <li><strong>Location:</strong> Port Blair, Andaman & Nicobar Islands</li>
+          <li><strong>Flag:</strong> The Tricolor (Tiranga) with a springing tiger symbol</li>
+          <li><strong>Declared:</strong> The Islands were renamed "Shaheed" (Martyr) and "Swaraj" (Self-rule) Islands</li>
+        </ul>
+      
+        <h3>Significance</h3>
+        <p>
+          This was the <strong>first time the Indian national flag was raised on Indian territory freed from colonial rule</strong>. It boosted the morale of freedom fighters and demonstrated Netaji's commitment to achieving independence by any means necessary.
+        </p>
+      
+        <h3>Legacy</h3>
+        <p>
+          The INA flag hoisting continues to be remembered as a proud moment in India's freedom movement. The location and date are now commemorated as symbols of patriotism and self-determination.
+        </p>
+      
+        <hr>
+      
+        <p><em>"This is not merely a flag. It is the symbol of the nation’s dignity and destiny."</em></p>
+      </div>
+
+
+
+      <div id="slogan" class="highlight-section hidden">
+        <center><h2>Famous Slogans</h2>
+        <img src="download (6).jpg" alt="Netaji Slogans"></center>
+        <p>"Give me blood, and I shall give you freedom!" and "Delhi Chalo!" were powerful calls that stirred nationalistic fervor and united people under a common cause.</p>
+        <h2>Voice of a Revolutionary Leader</h2>
+
+        <p>
+          Netaji Subhash Chandra Bose was not only a great freedom fighter but also a powerful orator and thinker. His slogans awakened patriotism in the hearts of millions and played a key role in mobilizing people against British colonial rule.
+        </p>
+      
+        <h3>1. "Give me blood, and I will give you freedom"</h3>
+        <p>
+          <strong>Meaning:</strong> A call to youth to sacrifice everything for the nation's freedom. This slogan became the battle cry of the Indian National Army (INA).
+        </p>
+      
+        <h3>2. "Delhi Chalo" (On to Delhi)</h3>
+        <p>
+          <strong>Meaning:</strong> A motivational call to the INA soldiers to march toward Delhi and liberate the country from British rule.
+        </p>
+      
+        <h3>3. "Ittehad, Etemad, Qurbani" (Unity, Faith, Sacrifice)</h3>
+        <p>
+          <strong>Meaning:</strong> This slogan emphasized the core values Netaji expected from every Indian — unity, belief in the cause, and readiness for sacrifice.
+        </p>
+      
+        <h3>4. "Jai Hind"</h3>
+        <p>
+          <strong>Meaning:</strong> This iconic salutation, meaning "Victory to India," was popularized by Netaji and later adopted by the Indian armed forces and civilians alike.
+        </p>
+      
+        <h3>5. "Freedom is not given, it is taken"</h3>
+        <p>
+          <strong>Meaning:</strong> A reminder that liberty must be seized through struggle and courage, not begged for.
+        </p>
+      
+        <h3>Legacy of His Words</h3>
+        <p>
+          Netaji's slogans were not just words — they were war cries that echoed across battlefields and into the hearts of Indian revolutionaries. Even today, they symbolize courage, sacrifice, and unwavering patriotism.
+        </p>
+      
+        <hr>
+      
+        <p><em>"Words can inspire a nation — and Netaji's words continue to echo through generations."</em></p>
+      </div>
+
+
+
+      <div id="women" class="highlight-section hidden">
+        <center><h2>Rani Jhansi Regiment</h2>
+        <img src="images (4).jpg" alt="Women Regiment"></center>
+        <p>Bose empowered women by forming the Rani Jhansi Regiment, one of the first all-female combat units in modern history, showing his progressive vision.</p>
+        <h2>India’s First All-Women Combat Regiment</h2>
+
+        <h3>Formation and Inspiration</h3>
+        <p>
+          The <strong>Rani Jhansi Regiment</strong> was an all-women's infantry regiment of the Indian National Army (INA), founded by <strong>Netaji Subhash Chandra Bose</strong> in 1943. Named after the fearless queen <strong>Rani Lakshmibai of Jhansi</strong>, it symbolized courage, empowerment, and patriotism.
+        </p>
+      
+        <h3>Purpose and Vision</h3>
+        <p>
+          Netaji believed women had equal roles to play in the fight for freedom. He envisioned the Rani Jhansi Regiment as a powerful force of young Indian women ready to take up arms against colonial rule.
+        </p>
+      
+        <h3>Key Facts</h3>
+        <ul>
+          <li><strong>Established:</strong> July 1943, in Singapore</li>
+          <li><strong>Commander:</strong> Captain Lakshmi Sahgal (later known as Lakshmi Sehgal)</li>
+          <li><strong>Strength:</strong> Approximately 1,000 to 1,500 women volunteers</li>
+          <li><strong>Role:</strong> Military training, combat support, and front-line duties</li>
+        </ul>
+      
+        <h3>Training and Operations</h3>
+        <p>
+          Women in the regiment underwent military training including rifle shooting, bayonet fighting, map reading, and jungle warfare. They were trained to serve on the front lines during the INA’s campaign toward India via Burma (now Myanmar).
+        </p>
+      
+        <h3>Legacy</h3>
+        <p>
+          Though the INA’s campaign ultimately did not succeed militarily, the creation of the Rani Jhansi Regiment was a groundbreaking step in Indian history. It showed the world that Indian women could rise as warriors for the nation’s freedom.
+        </p>
+      
+        <h3>Significance</h3>
+        <p>
+          The Rani Jhansi Regiment is remembered as a bold and revolutionary step for gender equality in India’s freedom movement. It continues to inspire generations of Indian women to contribute fearlessly to the nation.
+        </p>
+      
+        <hr>
+      
+        <p><em>"When women take up arms for freedom, no force can stop the rise of a nation."</em></p>
+      </div>
+
+
+
+      <div id="legacy" class="highlight-section hidden">
+        <center> <h2>Everlasting Legacy</h2>
+        <img src="download.jpg" alt="Netaji Legacy"></center>
+        <p>Netaji’s legacy continues to inspire political, military, and cultural spheres in India. Statues, memorials, and institutions across India are named after him.</p>
+        <h2>A Leader Beyond His Time</h2>
+
+        <p>
+          Netaji Subhash Chandra Bose’s contributions to India’s freedom struggle go far beyond battles and speeches. His fearless leadership, inclusive vision, and revolutionary approach have left a permanent imprint on the soul of the nation.
+        </p>
+      
+        <h3>1. Founder of the Indian National Army (INA)</h3>
+        <p>
+          By organizing the INA, Bose demonstrated that India could raise an independent army to fight colonial rule. The INA played a symbolic and psychological role in weakening British control in India.
+        </p>
+      
+        <h3>2. Inspiration for Future Generations</h3>
+        <p>
+          His bold slogans like <strong>"Give me blood, and I will give you freedom"</strong> and <strong>"Delhi Chalo"</strong> continue to inspire millions. His life is celebrated in schools, universities, and military institutions.
+        </p>
+      
+        <h3>3. Secular and Inclusive Ideals</h3>
+        <p>
+          Bose strongly believed in the unity of all Indians—Hindus, Muslims, Sikhs, Christians, and others. The INA was a true reflection of this belief, bringing people of different religions together under one flag.
+        </p>
+      
+        <h3>4. Role in National Symbols and Culture</h3>
+        <ul>
+          <li>The slogan <strong>"Jai Hind"</strong> was popularized by Bose and is now India’s official military greeting.</li>
+          <li>Institutions, roads, airports, and universities across India are named in his honor.</li>
+          <li>His birth anniversary on <strong>23rd January</strong> is celebrated as <strong>“Parakram Diwas”</strong> (Day of Valor).</li>
+        </ul>
+      
+        <h3>5. Global Recognition</h3>
+        <p>
+          Bose is respected globally as a fighter against colonialism. He built diplomatic relationships with countries like Japan and Germany in pursuit of India’s independence.
+        </p>
+      
+        <h3>6. Continued Relevance</h3>
+        <p>
+          In an era of growing nationalism and renewed appreciation of India’s freedom movement, Bose’s contributions remain deeply relevant. His uncompromising attitude toward justice, dignity, and independence serves as a guiding light.
+        </p>
+      
+        <hr>
+      
+        <p><em>"Netaji’s courage, sacrifice, and vision are woven into the very fabric of India’s identity."</em></p>
+      </div>
+    
+    
+    </div>
+  </div>
+
+  <script>
+    function showHighlight(id) {
+      const sections = document.querySelectorAll('.highlight-section');
+      sections.forEach(sec => sec.classList.add('hidden'));
+      document.getElementById(id).classList.remove('hidden');
+    }
+
+    showHighlight('flag');
+  </script>
+</body>
+</html>

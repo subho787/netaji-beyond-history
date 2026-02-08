@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Netaji Timeline</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .container {
+      display: flex;
+      height: 100vh;
+    }
+
+    .sidebar {
+      width: 20%;
+      background-color: #ffe6cc;
+      padding: 1em;
+      border-right: 2px solid #ccc;
+    }
+
+    .sidebar button {
+      display: block;
+      width: 100%;
+      margin: 0.5em 0;
+      padding: 10px;
+      font-weight: bold;
+      background-color: #ff9933;
+      border: none;
+      color: white;
+      cursor: pointer;
+      border-radius: 4px;
+    }
+
+    .sidebar button:hover {
+      background-color: #e67300;
+    }
+
+    .content {
+      flex: 1;
+      padding: 2em;
+      overflow-y: auto;
+      background: linear-gradient(to bottom, #ffb765, #ffffff, #41ff30);
+    }
+
+    .content img {
+      width: 27%;
+      height: 252px;
+      margin: 1em 0;
+      border: 2px solid #333;
+      border-radius: 45%;
+      opacity: 0;
+      transform: scale(1.2);
+      transition: opacity 0.5s , transform 0.5s;
+      animation: fade 4s forwards;
+      
+    }
+
+    
+@keyframes fade{
+  0%{
+    opacity:0;
+    transform: scale(0.2);
+  }
+  100%{
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+.content img:hover{
+    transition: all 1s ease-in-out;
+    border-radius: 10px;
+
+    /*animation: Light 4s linear infinite;*/
+
+}
+/*@keyframes Light {
+  0% {
+    box-shadow: 0 0 90px rgb(255, 166, 0);
+  }
+  50% {
+    box-shadow: 0 0 90px rgb(255, 255, 255);
+  }
+  100% {
+    box-shadow: 0 0 90px rgb(44, 156, 16);
+  }
+
+}*/
+
+  .hidden {
+      display: none;
+    }
+
+
+
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="sidebar">
+      <button onclick="showSection('y1897')">1897–1921</button><BR><BR>
+      <button onclick="showSection('y1921')">1921–1941</button><BR><BR>
+      <button onclick="showSection('y1941')">1941–1943</button><BR><BR>
+      <button onclick="showSection('y1943')">1943–1945</button><BR><BR>
+      <button onclick="showSection('y1945')">1945–?</button><BR><BR><BR><BR>
+      <a href="index.html"><button>HOME</button></a>
+    </div>
+    <div class="content" id="timeline-content">
+
+
+<div id="y1897" class="info-section">
+        <center><h1>1897–1921: Early Life & Education</h2><br><br><br>
+        <!--  <img src="dd.jpg" >  -->
+        </center><p>Subhas Chandra Bose was born on January 23, 1897 in Cuttack, Odisha. He was a brilliant student and graduated from Presidency College and later studied at Cambridge University. During this time, he was deeply influenced by Swami Vivekananda and Indian nationalism.</p>
+      <br>
+    <p><center><u><B>BIRTH</B></u>
+      <img src="images.jpg" align="right">
+      <br><br>
+        On 23rd January, 1897, a few days after Swami Vivekananda, the lion of Vedanta, set his foot on Indian soil, back from his triumphant world tour, another star was born in the Oriya Bazar in Cuttack who would be an embodiment of Swamiji's ideals. He was born at about 12 PM, to Janakinath Bose, who was to become a Rai Bahadur, and Prabhavati Devi, belonging to the erstwhile Datta family of Hatkhola, a well known family in Calcutta. He was the ninth of the fourteen children and was the sixth of the eight sons. Janakinath Bose was a well established lawyer practising in the bar of the court of Cuttack. His family hailed from the village Kodalia in South Bengal.
+    </center></p><br><br>
+    <p><center><u><b>CHILDHOOD</b></u>
+      <img src="download (1).jpg" align="left">
+      <br><br>
+        <b>Janaki Nath Bose</b> - father of Subhas Chandra Bose 
+Family of Subhas Bose along with his siblings - Subhas standing on the extreme right
+
+<b>Prabhavati Devi -</b> mother of Subhas Chandra Bose who belonged to the famous Datta family of Hatkhola, to whom a young Subhas Chandra wrote a most touching letter about his country's problems and his realization (translated from original Bengali) - "Mother, India is God's very own country. In this country God has incarnated in every age for teaching mankind, has sanctified the sinful world, and has planted the seed of Truth and Virtue in the heart of every Indian. That's why mother, I say that God loves India whole heartedly. In this country you will get whatever you want..."  </center></p>
+<br><br>
+ <p><center><u><B>EDUCATION</B></u><img src="download (12).jpg" align="right"><br><br>
+    Subhas Chandra Bose's educational journey began at a young age, reflecting his family's emphasis on Western education
+</center>
+       <P>
+            <UL>
+                <LI>
+                    <B><U> Early Education:</U><BR>
+                      
+                      <br>
+    - Baptist Mission's Protestant European School, Cuttack (1902-1909):</B> Bose's early education was marked by exposure to Western culture and values, with English as the primary medium of instruction.<BR>
+        <B>- Ravenshaw Collegiate School, Cuttack (1909-1912):</B> He continued his education, adding Bengali and Sanskrit to his curriculum, and exploring ideas from Hindu scriptures.
+                </LI>
+
+                <LI>
+                    <B><U> College Education:</U><BR>
+                        - Presidency College, Calcutta (1912-1915, February):</B> Bose studied philosophy, engaging with Western philosophers like Kant, Hegel, and Bergson.
+                        <BR>
+        <B>- Scottish Church College, Calcutta (1917-1919): </B>  After a brief expulsion, Bose completed his B.A. in philosophy, securing second place among Calcutta University's philosophy students.
+                </LI>
+                <LI>
+                    <B><U> Higher Education:</U><BR>
+    - University of Cambridge (1919-1921):</B>  Bose pursued the Mental and Moral Sciences Tripos, completing his B.A. in 1921. Although he passed, he was placed in the Third Class due to his lack of interest in the final exams, prioritizing nationalism over civil service.
+    <BR>
+            </LI>
+            </UL>
+
+       </P>
+</p>
+</div>
+
+
+
+<div id="y1921" class="info-section hidden">
+  <center> <h2>1921–1941: Political Rise</h2>
+        <img src="political.jpg" alt="Netaji Political Leader"></center>
+        <p>He joined the Indian National Congress and rose quickly through its ranks. He became Mayor of Calcutta and later the President of INC in 1938 and 1939. His radical ideas often clashed with Gandhi’s philosophies.</p>
+        <br><br>
+        
+        <center><h3><u>Early Involvement in Indian National Congress (1921-1932)</u></h3></center><br>
+        <ul>
+            <li><b>Meeting with Mahatma Gandhi:</b> Bose met Gandhi in Bombay (now Mumbai) in July 1921, discussing India's path to independence. Their views differed on means and ends, with Gandhi advocating non-violence and Bose open to various approaches.</li>
+            <li><b>Working with C.R. Das:</b> Bose joined the Indian National Congress, working under C.R. Das, who shared his vision for aggressive nationalism in Bengal.</li>
+            <li><b>Leadership Roles:</b> He held positions such as President of the Indian Youth Congress, Secretary of the Bengal State Congress, and CEO of the Calcutta Municipal Corporation.</li>
+            <li><b>Imprisonment:</b> Bose was arrested and imprisoned multiple times for his involvement in protests and nationalist activities.</li>
+        </ul><br><br>
+        
+        <center><h3><u>Rise to Prominence (1932-1941)</u></h3></center><br>
+        <ul>
+            <li><b>Becoming Congress President:</b> Bose was elected President of the Indian National Congress in 1938, but his differences with Gandhi and other leaders led to his resignation and eventual ousting from the party in 1939.</li>
+            <li><b>Founding the All India Forward Bloc:</b> Bose went on to form the All India Forward Bloc, a faction within the Congress that aimed for complete independence.</li>
+            <li><b>Traveling to Europe:</b> In April 1941, Bose arrived in Nazi Germany, seeking support for India's independence struggle.</li>
+        </ul><br><br>
+        
+        <center> <h3><u>Collaborations and Indian National Army (1941)</u></h3></center><br>
+        <ul>
+            <li><b>Meeting with Adolf Hitler:</b> Bose met Hitler in May 1942, securing an agreement for a submarine to transport him to Southeast Asia.</li>
+            <li><b>Indian National Army:</b> With Japanese support, Bose revamped the Indian National Army (INA), comprising Indian prisoners of war, to fight for India's independence.</li>
+        </ul>
+      
+</div>
+
+      
+      
+      
+      
+      <div id="y1941" class="info-section hidden">
+        <center><h2>1941–1943: Escape & Alliance</h2>
+        <img src="download (3).jpg" alt="Netaji Escape"></center>
+        <p>In 1941, Bose escaped from British surveillance and traveled via Afghanistan and Germany. He later moved to Japan where he began efforts to form the Indian National Army (INA).</p>
+        <br><br>
+        <center><h2><u>Escape and Collaboration</u></h2></center><br>
+        <ul>
+          <li><strong>Arrival in Nazi Germany (April 1941):</strong> Bose arrived in Germany, seeking support for India's independence struggle. The German leadership offered him sympathy, and he established the Free India Centre in Berlin.</li>
+          <li><strong>Recruitment of Indian Legion:</strong> A 3,000-strong Free India Legion was formed from Indian POWs captured by Erwin Rommel's Afrika Korps to serve under Bose.</li>
+          <li><strong>Meeting with Adolf Hitler (May 1942):</strong> Bose met Hitler, securing an agreement to arrange a submarine for his journey to Southeast Asia.</li>
+        </ul><br><br>
+      
+        <center><h2><u>Journey to Southeast Asia</u></h2></center><br>
+        <ul>
+          <li><strong>Departure from Germany (February 1943):</strong> Bose boarded a German submarine, transferring to a Japanese submarine off Madagascar.</li>
+          <li><strong>Arrival in Japanese-held Sumatra (May 1943):</strong> Bose disembarked, marking the beginning of his collaboration with Japan.</li>
+        </ul><br><br>
+      
+        <center><h2><u>Indian National Army and Provisional Government</u></h2></center><br>
+        <ul>
+          <li><strong>Revamping the Indian National Army (INA):</strong> With Japanese support, Bose revamped the INA, comprising Indian prisoners of war.</li>
+          <li><strong>Provisional Government of Free India:</strong> A provisional government was declared on the Japanese-occupied Andaman and Nicobar Islands, with Bose as its head.</li>
+        </ul>
+    
+      </div>
+
+      
+    
+    <div id="y1943" class="info-section hidden">
+      <center><h2>1943–1945: INA & Military Campaign</h2>
+        <img src="download (4).jpg" alt="INA Army"></center>
+        <p>Bose led the INA in battles against British forces in northeastern India. Though ultimately unsuccessful militarily, his campaign significantly boosted Indian morale and patriotism.</p>
+      <br><br>
+      <center><h2><u>Leadership and Military Efforts</u></h2></center><br>
+  <ul>
+    <li><strong>Revamping the INA:</strong> With Japanese support, Bose revamped the INA, comprising Indian prisoners of war, to fight for India's independence.</li>
+    <li><strong>Provisional Government:</strong> Bose declared a Provisional Government of Free India on the Japanese-occupied Andaman and Nicobar Islands, serving as its head of state, prime minister, minister of war, and minister of foreign affairs.</li>
+    <li><strong>Military Campaigns:</strong> Bose's leadership of the INA was marked by military campaigns against British forces in Burma and India. However, the INA faced significant challenges, and many of its soldiers were killed or captured.</li>
+  </ul><br><br>
+
+  <center><h2><u>Challenges and Controversies</u></h2></center><br>
+  <ul>
+    <li><strong>Japanese Control:</strong> Despite his leadership, Bose had limited control over the INA, with the Japanese military holding significant sway.</li>
+    <li><strong>Military Unskilfulness:</strong> The Japanese considered Bose to be militarily unskilled, which affected the INA's performance.</li>
+    <li><strong>Legacy Concerns:</strong> Bose's collaborations with Axis powers, including Nazi Germany and Fascist Japan, have raised concerns about his legacy and potential authoritarian leanings.</li>
+  </ul>
+      </div>
+
+      
+      
+      <div id="y1945" class="info-section hidden">
+        <center><h2>1945–?: Legacy & Mystery</h2>
+        <img src="download (10).jpg" alt="Netaji Mystery"></center>
+        <p>Netaji was reported to have died in a plane crash in 1945. However, mystery surrounds his death with many theories about him surviving. His legacy remains vital to Indian nationalism.</p>
+      <br><br>
+      <center><h2><u>Immediate Aftermath</u></h2></center><br>
+      <ul>
+        <li><strong>Death and Speculation:</strong> Bose died on August 18, 1945, from third-degree burns after his plane crashed in Japanese Taiwan. Many Indians didn't believe the crash had occurred, expecting Bose to return and secure India's independence.</li>
+        <li><strong>Indian National Army Trials:</strong> The British Raj charged 300 INA officers with treason, but eventually backtracked due to opposition from the Congress and growing sentiment for rapid decolonization.</li>
+      </ul><br><br>
+    
+      <center><h2><u>Legacy and Impact</u></h2></center><br>
+      <ul>
+        <li><strong>Complex Legacy:</strong> Bose's collaborations with Axis powers, including Nazi Germany and Fascist Japan, pose serious ethical dilemmas. His reluctance to criticize German anti-Semitism and offer refuge to its victims remains a point of contention.</li>
+        <li><strong>Heroism and Patriotism:</strong> Despite controversies, many in India view Bose as a hero, praising his patriotism and efforts towards independence. His saga serves as a counterpoint to Gandhi's non-violent resistance movement.</li>
+        <li><strong>Influence on Indian Independence:</strong> Bose's efforts, though militarily unsuccessful, contributed to the weakening of British colonial rule. The INA trials and subsequent public outcry accelerated India's journey towards independence.</li>
+      </ul>
+      
+      </div>
+    </div>
+  </div>
+
+  <script>
+    function showSection(id) {
+      const sections = document.querySelectorAll('.info-section');
+      sections.forEach(sec => sec.classList.add('hidden'));
+      document.getElementById(id).classList.remove('hidden');
+    }
+
+
+    // Show default section on load
+    showSection('y1897');
+  </script>
+</body>
+</html>

@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Business Slider</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: #111;
+      font-family: sans-serif;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      height: 100vh;
+      overflow: hidden;
+    }
+    .carousel-container {
+      position: relative;
+      width: 95%;
+      max-width: 1200px;
+      height: 858vh;
+      overflow: hidden;
+    }
+    .carousel {
+      position: relative;
+      width: 100%;
+      height: 100%;
+    }
+    .carousel-item {
+      position: absolute;
+      width: 350px;
+      height: 480px;
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 15px 30px rgba(0,0,0,0.4);
+      transition: all 0.6s ease;
+      background: #222;
+      color: white;
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-end;
+      opacity: 0;
+      transform: scale(0.8);
+      animation: border 4s linear infinite;
+    }
+    .carousel-item img {
+      width: 100%;
+      height: 100%;
+      
+      position: absolute;
+      top: 0;
+      left: 0;
+      z-index: 0;
+      
+ }
+  @keyframes border {
+    0% {
+      box-shadow: 0 0 90px rgb(0, 68, 255);
+    }
+    50% {
+      box-shadow: 0 0 90px rgb(255, 217, 1);
+    }
+    100% {
+      box-shadow: 0 0 90px rgb(51, 255, 0);
+    }
+ 
+  }
+
+    .caption {
+      background: rgba(0,0,0,0.6);
+      padding: 10px;
+      text-align: center;
+      z-index: 1;
+      position: relative;
+    }
+    .center {
+      opacity: 1;
+      transform: translateX(0) scale(1);
+      z-index: 3;
+      filter: none;
+      left: calc(50% - 150px);
+    }
+    .left {
+      opacity: 0.5;
+      filter: blur(3px);
+      transform: translateX(-100px) scale(0.85) rotateY(15deg);
+      z-index: 1;
+      left: calc(50% - 450px);
+    }
+    .right {
+      opacity: 0.5;
+      filter: blur(3px);
+      transform: translateX(100px) scale(0.85) rotateY(-15deg);
+      z-index: 1;
+      left: calc(50% + 150px);
+    }
+    .nav-button {
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      background: white;
+      border: none;
+      border-radius: 50%;
+      font-size: 30px;
+      width: 50px;
+      height: 50px;
+      cursor: pointer;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+      z-index: 10;
+      opacity: 0.9;
+    }
+    #prev { left: 10px; }
+    #next { right: 10px; }
+    .nav-button:disabled {
+      opacity: 0.3;
+      cursor: default;
+    }
+
+    .back-button-container {
+      margin-top: 10px;
+    }
+    .back-button-container button {
+      background: #00ffff;
+      color: #111;
+      padding: 10px 25px;
+      font-size: 18px;
+      border: none;
+      border-radius: 30px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+      cursor: pointer;
+      transition: background 0.3s ease;
+    }
+    .back-button-container button:hover {
+      background: #00ccff;
+    }
+
+    @media (max-width: 768px) {
+      .carousel-item {
+        width: 240px;
+        height: 360px;
+      }
+      .center { left: calc(50% - 120px); }
+      .left { left: calc(50% - 360px); }
+      .right { left: calc(50% + 120px); }
+    }
+  </style>
+</head>
+<body>
+
+<div class="carousel-container">
+  <div class="carousel" id="carousel">
+    <!-- 22 Images dynamically added -->
+  </div>
+  <button class="nav-button" id="prev">&#10094;</button>
+  <button class="nav-button" id="next">&#10095;</button>
+</div>
+
+<div class="back-button-container"><a href="index.html">
+  <button onclick="index.html()">Back</button></a>
+</div>
+
+<script>
+  const images = Array.from({length: 25}, (_, i) => ({
+    src:`images/image (${i + 1}).jpg`,
+    caption: `Image ${i + 1}`
+  }));
+
+  const carousel = document.getElementById('carousel');
+  let index = 0;
+
+  function createItems() {
+    carousel.innerHTML = '';
+    images.forEach((img, i) => {
+      const div = document.createElement('div');
+      div.className = 'carousel-item';
+      div.innerHTML = `<img src="${img.src}" /><div class="caption">${img.caption}</div>`;
+      carousel.appendChild(div);
+    });
+  }
+
+  function updateCarousel() {
+    const items = document.querySelectorAll('.carousel-item');
+    items.forEach((item, i) => item.className = 'carousel-item');
+
+    if (items[index - 1]) items[index - 1].classList.add('left');
+    if (items[index]) items[index].classList.add('center');
+    if (items[index + 1]) items[index + 1].classList.add('right');
+
+    document.getElementById('prev').disabled = index === 0;
+    document.getElementById('next').disabled = index === images.length - 1;
+  }
+
+  document.getElementById('prev').onclick = () => {
+    if (index > 0) index--;
+    updateCarousel();
+  };
+
+  document.getElementById('next').onclick = () => {
+    if (index < images.length - 1) index++;
+    updateCarousel();
+  };
+
+  createItems();
+  updateCarousel();
+</script>
+
+</body>
+</html>

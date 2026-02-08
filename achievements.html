@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Netaji Achievements</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .container {
+      display: flex;
+      height: 100vh;
+    }
+
+    .sidebar {
+      width: 20%;
+      background-color: #ccffcc;
+      padding: 1em;
+      border-right: 2px solid #ccc;
+    }
+
+    .sidebar button {
+      display: block;
+      width: 100%;
+      margin: 0.5em 0;
+      padding: 10px;
+      font-weight: bold;
+      background-color: #138808;
+      border: none;
+      color: white;
+      cursor: pointer;
+      border-radius: 4px;
+    }
+
+    .sidebar button:hover {
+      background-color: #0b5d05;
+    }
+
+    .content {
+      flex: 1;
+      padding: 2em;
+      overflow-y: auto;
+      background: linear-gradient(to right, #ffb765, #ffffff, #41ff30);
+    }
+
+    .content img {
+      width: 27%;
+      height: 252px;
+      margin: 1em 0;
+      border: 2px solid #333;
+      border-radius: 45%;
+      opacity: 0;
+      transform: scale(1.2);
+      transition: opacity 0.5s , transform 0.5s;
+      animation: fade 4s forwards;
+      
+    }
+
+    
+@keyframes fade{
+  0%{
+    opacity:0;
+    transform: scale(0.2);
+  }
+  100%{
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+.content img:hover{
+    transition: all 1s ease-in-out;
+    border-radius: 10px;
+}
+
+    .hidden {
+      display: none;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="sidebar">
+      <button onclick="showAchievement('president')">INC Presidency</button><BR><BR>
+      <button onclick="showAchievement('ina')">Formation of INA</button><BR><BR>
+      <button onclick="showAchievement('international')">International Support</button><BR><BR>
+      <button onclick="showAchievement('ideology')">Political Ideology</button>
+      <BR><BR><BR><BR><BR>
+      <a href="index.html"><button>HOME</button></a>
+    </div>
+
+    <div class="content">
+      <div id="president" class="achievement-section">
+        <center><h2>President of Indian National Congress</h2>
+        <img src="download (2).jpg" alt="INC President"></center>
+        <p>Netaji served as Congress President in 1938 and 1939. He pushed for immediate and total independence, creating ideological rifts with Gandhi and other leaders.
+        Netaji Subhash Chandra Bose's presidency of the INC was a significant achievement in his fight for India's independence. Here are some key highlights:</p>
+        <br><br><br>
+        <h2><u>Key Highlights</u></h2>
+        
+        <ul>
+        <li><strong>First Term</strong>: Bose was elected as the President of the INC in 1938, showcasing his growing influence within the party. During his tenure, he emphasized the need for radical action against British rule.</li>
+        <li><strong>Second Term</strong>: Bose was re-elected as President in 1939, but his differences with Gandhi and other leaders became more pronounced. He advocated for greater powers and a more assertive approach, which led to disagreements.</li>
+        <li><strong>Resignation and Ousting</strong>: Due to the disagreements, Bose eventually resigned as President and was ousted from the party. This marked a turning point in his relationship with the INC and Gandhi.</li>
+        </ul><br>
+        
+        <h2><u>Notable Aspects</u></h2>
+        
+        <ul>
+        <li><strong>Radical Approach</strong>: Bose's leadership style was more assertive and radical compared to Gandhi's non-violent approach.</li>
+        <li><strong>Vision for India</strong>: Bose's vision for India's future differed from Gandhi's, with Bose being more open to authoritarian models of governance.</li>
+        <li><strong>Impact on Indian Independence</strong>: Bose's efforts, although not directly aligned with the INC's approach, contributed to the broader movement for Indian independence.</li>
+        </ul>
+      </div>
+
+     
+     
+     
+      <div id="ina" class="achievement-section hidden">
+        <center><h2>Formation of Indian National Army (INA)</h2>
+        <img src="images (21).jpg" alt="INA Formation"></center>
+        <p>One of Bose’s greatest achievements was organizing Indian soldiers and forming the INA in Japan to fight for India's freedom through military force.</p>
+        <br><br><br><h2><u>Formation and Purpose</u></h2>
+
+        <ul>
+        <li><strong>Establishment</strong>: The INA was formed in 1942 in Southeast Asia, with the help of Japan, to fight for India's independence from British rule.</li>
+        <li><strong>Objective</strong>: The INA's primary objective was to liberate India from British colonial rule, using armed struggle if necessary.</li>
+        </ul><br>
+        
+        <h2><u>Key Features</u></h2>
+        
+        <ul>
+        <li><strong>Composition</strong>: The INA was composed of Indian soldiers who were prisoners of war or had defected from the British Indian Army.</li>
+        <li><strong>Leadership</strong>: Netaji Subhash Chandra Bose was the supreme commander of the INA, providing leadership and direction to the army.</li>
+        <li><strong>Military Campaigns</strong>: The INA fought alongside the Japanese army in Burma and India, with some notable military campaigns.</li>
+        </ul><br>
+        
+        <h2><u>Legacy</h2></u>
+        
+        <ul>
+        <li><strong>Impact on Indian Independence</strong>: The INA's efforts, although ultimately unsuccessful in achieving immediate independence, contributed to the broader movement for Indian independence.</li>
+        <li><strong>Symbolic Significance</strong>: The INA served as a symbol of Indian nationalism and resistance against British rule, inspiring many Indians to fight for their freedom.</li>
+        </ul>
+      
+      </div>
+
+      <div id="international" class="achievement-section hidden">
+        <center><h2>Securing International Support</h2>
+        <img src="images (3).jpg" alt="Netaji with Axis Leaders"></center>
+        <p>Bose successfully sought support from Germany and Japan during WWII, aiming to build a global alliance for India's liberation.</p>
+      <br><br><br>
+      <h2><u>Securing Support from Axis Powers</u></h2>
+
+<ul>
+<li><strong>Germany</strong>: Bose sought support from Nazi Germany, meeting with Adolf Hitler and securing an agreement for military cooperation.</li>
+<li><strong>Japan</strong>: Bose formed an alliance with Japan, which provided significant military and financial support for the Indian National Army (INA).</li>
+</ul><br>
+
+<h2><u>Diplomatic Efforts</u></h2>
+
+<ul>
+<li><strong>International Diplomacy</strong>: Bose traveled extensively, meeting with leaders and diplomats to secure support for India's independence struggle.</li>
+<li><strong>Global Networking</strong>: Bose built a network of international contacts, including politicians, military leaders, and activists, to promote India's cause.</li>
+</ul><br>
+
+<h2><u>Impact</u></h2>
+
+<ul>
+<li><strong>Military Support</strong>: International support enabled the INA to launch military campaigns against British forces, contributing to the broader movement for Indian independence.</li>
+<li><strong>Global Awareness</strong>: Bose's diplomatic efforts raised international awareness about India's struggle for independence, putting pressure on the British government.</li>
+</ul><br>
+
+<h2><u>Legacy</u></h2>
+
+<ul>
+<li><strong>Complex Legacy</strong>: Bose's alliances with Axis powers have been subject to controversy and debate, with some questioning the morality and pragmatism of these alliances.</li>
+<li><strong>Inspiration</strong>: Despite controversy, Bose's efforts to secure international support remain an inspiration for those seeking to challenge colonialism and oppression.</li>
+</ul>
+      
+      </div>
+
+
+
+      <div id="ideology" class="achievement-section hidden">
+       <center> <h2>Visionary Political Ideology</h2>
+        <img src="images (5).jpg" alt="Netaji Ideology"></center>
+        <p>He envisioned a secular, socialist India with modern infrastructure and strong centralized leadership—decades ahead of his time.</p>
+        <br><br><br>
+        <h2><u>Key Principles</u></h2>
+
+        <ul>
+        <li><strong>Nationalism</strong>: Bose believed in the importance of nationalism and the need for India to be free from British colonial rule.</li>
+        <li><strong>Socialism</strong>: Bose was influenced by socialist ideas and believed in the need for economic and social reform in India.</li>
+        <li><strong>Secularism</strong>: Bose advocated for a secular India, where people of all religions and backgrounds could live together in harmony.</li>
+        </ul><br>
+        
+        <h2><u>Vision for India</u></h2>
+        
+        <ul>
+        <li><strong>Independent India</strong>: Bose's primary goal was to achieve India's independence from British rule, and he was willing to take bold action to achieve this goal.</li>
+        <li><strong>Modernization</strong>: Bose believed in the importance of modernizing India's economy, industry, and infrastructure to make it a strong and prosperous nation.</li>
+        <li><strong>Youth Empowerment</strong>: Bose believed in the importance of empowering India's youth to take a leading role in the country's development and independence movement.</li>
+        </ul><br>
+        
+        <h2><u>Legacy</u></h2>
+        
+        <ul>
+        <li><strong>Inspiration</strong>: Bose's visionary political ideology has inspired many Indians and continues to influence Indian politics and society today.</li>
+        <li><strong>Complex Legacy</strong>: Bose's ideology has been subject to interpretation and debate, with some criticizing his alliances with Axis powers and others praising his commitment to Indian independence.</li>
+        </ul><br>
+        
+        <h2><u>Impact</u></h2>
+        
+        <ul>
+        <li><strong>Indian Independence Movement</strong>: Bose's ideology played a significant role in shaping the Indian independence movement, inspiring many to fight for freedom and self-rule.</li>
+        <li><strong>Post-Independence India</strong>: Bose's ideas continue to influence Indian politics, economy, and society, with many regarding him as a visionary leader who fought for India's freedom and development.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    function showAchievement(id) {
+      const sections = document.querySelectorAll('.achievement-section');
+      sections.forEach(sec => sec.classList.add('hidden'));
+      document.getElementById(id).classList.remove('hidden');
+    }
+
+    // Default view
+    showAchievement('president');
+  </script>
+</body>
+</html>
